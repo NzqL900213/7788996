@@ -1,0 +1,7 @@
+{
+  "name": "NzqL 記帳",
+  "description": "具備 AI 智慧分析、排班日曆與資產追蹤的頂級個人記帳工具。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
